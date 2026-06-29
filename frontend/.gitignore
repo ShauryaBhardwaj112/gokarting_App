@@ -1,0 +1,10 @@
+# Node Modules ignore rahenge
+node_modules/
+dist/
+
+# Env aur Local secrets
+.env
+.env.local
+
+# Ensure karein ki .mp4 extension explicitly blocked na ho
+# Aapka frontend/public/videos/Final.mp4 automatically GitHub par push ho jayega
