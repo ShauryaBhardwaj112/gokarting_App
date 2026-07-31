@@ -1,0 +1,33 @@
+# data.yaml  —  Go-Kart Dataset Configuration
+# ─────────────────────────────────────────────
+# Fixes from original data.txt:
+#   1. Renamed to data.yaml  (YOLO requires .yaml, not .txt)
+#   2. Fixed paths: 'images/train' and 'images/val' (standard Roboflow export layout)
+#   3. Fixed class name: 'kart' instead of 'surfing'
+#   4. nc: 1 — only one class (the kart)
+# ─────────────────────────────────────────────
+
+# After downloading your dataset from Roboflow (YOLOv8 format),
+# your folder structure will look like this:
+#
+#   gokart_dataset/
+#     images/
+#       train/   ← training images
+#       val/     ← validation images
+#     labels/
+#       train/   ← YOLO .txt annotation files
+#       val/
+#     data.yaml  ← this file (place it here)
+
+# data.yaml - Go-Kart Dataset Configuration
+# Roboflow folder: Object_Detection
+# Is file ko rakho: C:\Users\shaur\MajorProject\MajorProject\Object_Detection\data.yaml
+ 
+# Roboflow ka exported data.yaml already sahi paths deta hai.
+# Agar error aaye toh neeche wale paths manually check karo:
+ 
+train: C:\Users\shaur\MajorProject\MajorProject\Object_Detection\train\images
+val:   C:\Users\shaur\MajorProject\MajorProject\Object_Detection\valid\images
+ 
+nc: 1
+names: ['kart']
